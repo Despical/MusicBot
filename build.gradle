@@ -19,15 +19,15 @@ repositories {
 }
 
 dependencies {
-    implementation 'net.dv8tion:JDA:6.7.0'
-    implementation 'club.minnced:jdave-api:0.1.8'
-    implementation 'club.minnced:jdave-native-win-x86-64:0.1.8'
-    implementation 'club.minnced:jdave-native-linux-x86-64:0.1.8'
+    implementation 'net.dv8tion:JDA:6.8.0'
+    implementation 'club.minnced:jdave-api:0.1.9'
+    implementation 'club.minnced:jdave-native-win-x86-64:0.1.9'
+    implementation 'club.minnced:jdave-native-linux-x86-64:0.1.9'
     implementation 'dev.arbjerg:lavaplayer:2.2.7'
     implementation 'dev.lavalink.youtube:v2:34ee4c5f6b4608c19880ff62f80540c0048f537e-SNAPSHOT'
-    implementation 'io.github.cdimascio:dotenv-java:3.2.0'
-    implementation 'com.fasterxml.jackson.core:jackson-databind:2.23.0'
-    implementation 'ch.qos.logback:logback-classic:1.6.8'
+    implementation 'io.github.cdimascio:dotenv-java:3.3.0'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.23.1'
+    implementation 'ch.qos.logback:logback-classic:1.6.10'
 
     compileOnly 'org.projectlombok:lombok:1.18.48'
 
